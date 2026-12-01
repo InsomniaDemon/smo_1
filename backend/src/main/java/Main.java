@@ -9,8 +9,8 @@ public class Main {
     private static final int DEFAULT_SOURCE_COUNT = 3;
     private static final int DEFAULT_DEVICE_COUNT = 2;
     private static final int DEFAULT_BUFFER_CAPACITY = 5;
-    private static final int DEFAULT_REQUESTS_PER_SOURCE = 20;
-    private static final double DEFAULT_LAMBDA = 0.8;
+    private static final int DEFAULT_REQUESTS_PER_SOURCE = 1000;
+    private static final double DEFAULT_LAMBDA = 3;
     private static final double DEFAULT_SERVICE_MIN = 0.8;
     private static final double DEFAULT_SERVICE_MAX = 1.2;
 

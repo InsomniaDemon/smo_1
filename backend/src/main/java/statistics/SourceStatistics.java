@@ -60,4 +60,8 @@ public class SourceStatistics {
         return completed == 0 ? 0 : Math.max(0,
                 serviceSquareSum / completed - averageService() * averageService());
     }
+
+    double getSystemTimeSum() {
+        return systemTimeSum;
+    }
 }
